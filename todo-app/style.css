@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  width: 400px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+.input-group {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+input,
+select,
+button {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+input {
+  flex: 1;
+}
+
+button {
+  background: #28a745;
+  color: white;
+  margin-left: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+li {
+  padding: 8px;
+  background: #f9f9f9;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+li:hover {
+  background: #f0f0f0;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.low {
+  border-left: 5px solid green;
+}
+.medium {
+  border-left: 5px solid orange;
+}
+.high {
+  border-left: 5px solid red;
+}
+
+.delete {
+  color: red;
+  font-weight: bold;
+  cursor: pointer;
+}
